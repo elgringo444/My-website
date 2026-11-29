@@ -269,6 +269,8 @@
       Your browser does not support the video tag.
     </video>
   </div>
+
+  <div class="gringo-clip-actions" data-clip="freefire_highlights" data-title="Free Fire Best Highlights"><button type="button" class="gringo-action-btn gringo-like-btn"><span>&#10084;</span><span>Like</span><span class="gringo-like-count">1</span></button><button type="button" class="gringo-action-btn gringo-share-btn"><span>&#8618;</span><span>Share</span></button><span class="gringo-action-status"></span></div>
 </section>
 <style id="gringo-extra-style">
   #gringo-extra-hub {
@@ -356,3 +358,56 @@
   </div>
 </section>
 <footer id="gringo-footer">&copy; 2026 MKY EL GRINGO. All rights reserved.</footer>
+
+<style id="gringo-actions-style">
+.gringo-clip-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 12px; direction: ltr; }
+.gringo-action-btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 10px; background: rgba(255, 255, 255, 0.07); color: #f8fafc; border: 1px solid rgba(255, 255, 255, 0.16); font-size: 0.88rem; font-weight: 700; cursor: pointer; }
+.gringo-action-btn.liked { background: rgba(239, 68, 68, 0.2); border-color: rgba(248, 113, 113, 0.55); color: #fca5a5; }
+.gringo-action-status { font-size: 0.82rem; color: #94a3b8; margin-left: 4px; }
+</style>
+<script id="gringo-actions-script">
+(function() {
+  const pageUrl = window.location.href;
+  document.querySelectorAll(".gringo-clip-actions").forEach((box, idx) => {
+    const key = "gringo_like_" + (box.dataset.clip || ("clip_" + idx));
+    const btn = box.querySelector(".gringo-like-btn");
+    const countEl = box.querySelector(".gringo-like-count");
+    const shareBtn = box.querySelector(".gringo-share-btn");
+    const statusEl = box.querySelector(".gringo-action-status");
+    let baseCount = parseInt(countEl.textContent, 10) || 0;
+    let liked = localStorage.getItem(key) === "1";
+
+    function render() {
+      btn.classList.toggle("liked", liked);
+      countEl.textContent = liked ? baseCount + 1 : baseCount;
+    }
+    render();
+
+    btn.addEventListener("click", () => {
+      liked = !liked;
+      localStorage.setItem(key, liked ? "1" : "0");
+      render();
+      if (statusEl) statusEl.textContent = liked ? "Liked!" : "";
+    });
+
+    shareBtn.addEventListener("click", async () => {
+      const title = box.dataset.title || "MKY EL GRINGO Clip";
+      if (navigator.share) {
+        try {
+          await navigator.share({ title: title, url: pageUrl });
+          if (statusEl) statusEl.textContent = "Shared!";
+          return;
+        } catch (e) {}
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        try {
+          await navigator.clipboard.writeText(pageUrl);
+          if (statusEl) statusEl.textContent = "Link copied!";
+          return;
+        } catch (e) {}
+      }
+      if (statusEl) statusEl.textContent = pageUrl;
+    });
+  });
+})();
+</script>
