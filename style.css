@@ -371,3 +371,137 @@ html, body {
   0%, 100% { transform: scale(1); opacity: 1; }
   50% { transform: scale(1.4); opacity: 0.55; }
 }
+
+html, body {
+  direction: ltr;
+  text-align: left;
+}
+
+.welcome-banner {
+  position: relative;
+  overflow: hidden;
+  max-width: 760px;
+  margin: 20px auto 24px;
+  padding: 28px 22px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #064e3b 0%, #0f172a 50%, #1e3a8a 100%);
+  background-size: 200% 200%;
+  border: 1px solid rgba(52, 211, 153, 0.45);
+  box-shadow: 0 14px 36px rgba(16, 185, 129, 0.22);
+  animation: bannerFlow 6s ease infinite;
+}
+
+.welcome-banner::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.14), transparent);
+  transform: skewX(-20deg);
+  animation: bannerShine 4.5s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.welcome-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #6ee7b7;
+  background: rgba(16, 185, 129, 0.18);
+  border: 1px solid rgba(110, 231, 183, 0.45);
+  padding: 5px 12px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+
+.welcome-tag::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #34d399;
+  box-shadow: 0 0 10px #34d399;
+  animation: liveDot 1.6s ease-in-out infinite;
+}
+
+.welcome-banner h1 {
+  margin: 0 0 8px;
+  font-size: 1.85rem;
+  font-weight: 800;
+  background: linear-gradient(90deg, #ffffff, #6ee7b7, #fde047);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.welcome-banner p {
+  margin: 0;
+  color: #e2e8f0;
+  font-size: 0.98rem;
+  line-height: 1.6;
+}
+
+.social-store-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin-top: 14px;
+}
+
+.store-social-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 11px 18px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-decoration: none;
+  color: #ffffff;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, opacity 0.18s ease;
+}
+
+.store-social-btn:hover,
+.store-social-btn:active {
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
+
+.store-social-btn svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+  flex-shrink: 0;
+}
+
+.btn-wa-store {
+  background: linear-gradient(135deg, #25d366, #128c7e);
+  box-shadow: 0 8px 20px rgba(37, 211, 102, 0.28);
+}
+
+.btn-yt-store {
+  background: linear-gradient(135deg, #ff0033, #cc0000);
+  box-shadow: 0 8px 20px rgba(255, 0, 51, 0.28);
+}
+
+@keyframes bannerFlow {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+@keyframes bannerShine {
+  0%, 60% { left: -120%; }
+  100% { left: 160%; }
+}
+
+@keyframes liveDot {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.4); opacity: 0.55; }
+}
