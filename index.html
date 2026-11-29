@@ -205,6 +205,38 @@ footer .logo {
   will-change: transform, text-shadow;
 }
 
+
+.social-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.btn-youtube {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: linear-gradient(135deg, #ff0033, #c40026);
+  color: #ffffff !important;
+  font-weight: 700;
+  text-decoration: none;
+  padding: 11px 20px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 6px 18px rgba(255, 0, 51, 0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.btn-youtube:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(255, 0, 51, 0.4);
+  filter: brightness(1.06);
+}
+
 </style>
 </head>
 <body>
@@ -226,6 +258,7 @@ footer .logo {
       <div class="actions">
         <a href="#video-section" class="btn-primary">شاهد المقطع</a>
         <a href="https://wa.me/22227874189" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">تواصل عبر واتساب</a>
+  <a class="btn-youtube" href="https://www.youtube.com/@YOUR_CHANNEL" target="_blank" rel="noopener noreferrer">قناة يوتيوب</a>
       </div>
     </section>
 
