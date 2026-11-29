@@ -225,3 +225,65 @@ footer {
   margin: 0;
   opacity: 0.85;
 }
+
+html, body {
+  direction: ltr;
+  text-align: left;
+}
+
+.welcome-banner {
+  position: relative;
+  overflow: hidden;
+  margin: 18px auto 24px;
+  padding: 26px 20px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.16), rgba(59, 130, 246, 0.12), rgba(255, 255, 255, 0.04));
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+  text-align: left;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+  animation: welcomePulse 4s ease-in-out infinite;
+}
+
+.welcome-banner:hover,
+.welcome-banner:active {
+  transform: translateY(-2px);
+  border-color: rgba(52, 211, 153, 0.55);
+  box-shadow: 0 16px 36px rgba(16, 185, 129, 0.18);
+}
+
+.welcome-tag {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #34d399;
+  background: rgba(16, 185, 129, 0.14);
+  border: 1px solid rgba(52, 211, 153, 0.35);
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.welcome-banner h1 {
+  margin: 0 0 8px;
+  font-size: 1.75rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+}
+
+.welcome-banner p {
+  margin: 0;
+  opacity: 0.9;
+  line-height: 1.6;
+}
+
+@keyframes welcomePulse {
+  0%, 100% {
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+  }
+  50% {
+    box-shadow: 0 14px 34px rgba(16, 185, 129, 0.16);
+  }
+}
