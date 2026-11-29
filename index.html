@@ -1,8 +1,88 @@
-
+<style id="gringo-hero-style">
+.welcome-banner {
+  position: relative !important;
+  overflow: hidden !important;
+  max-width: 760px !important;
+  margin: 18px auto 22px !important;
+  padding: 26px 22px !important;
+  border-radius: 20px !important;
+  background: linear-gradient(125deg, #059669 0%, #2563eb 48%, #7c3aed 100%) !important;
+  background-size: 220% 220% !important;
+  border: 1px solid rgba(255, 255, 255, 0.28) !important;
+  box-shadow: 0 14px 34px rgba(37, 99, 235, 0.35), 0 0 24px rgba(16, 185, 129, 0.22) !important;
+  text-align: left !important;
+  animation: gringoGradShift 6s ease infinite, gringoFloat 3.6s ease-in-out infinite !important;
+}
+.welcome-banner::before {
+  content: "" !important;
+  position: absolute !important;
+  top: -50% !important;
+  left: -60% !important;
+  width: 45% !important;
+  height: 200% !important;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.28), transparent) !important;
+  transform: rotate(22deg) !important;
+  animation: gringoSweep 4s ease-in-out infinite !important;
+  pointer-events: none !important;
+}
+.welcome-tag {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  padding: 5px 12px !important;
+  border-radius: 999px !important;
+  background: rgba(9, 13, 22, 0.45) !important;
+  border: 1px solid rgba(255, 255, 255, 0.25) !important;
+  color: #fde047 !important;
+  font-size: 0.78rem !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  margin-bottom: 12px !important;
+}
+.welcome-tag::before {
+  content: "" !important;
+  width: 9px !important;
+  height: 9px !important;
+  border-radius: 50% !important;
+  background: #4ade80 !important;
+  box-shadow: 0 0 12px #4ade80 !important;
+  animation: gringoPulseDot 1.4s ease-in-out infinite !important;
+}
+.welcome-banner h1 {
+  margin: 0 0 8px !important;
+  font-size: 1.85rem !important;
+  font-weight: 900 !important;
+  color: #ffffff !important;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35) !important;
+}
+.welcome-banner p {
+  margin: 0 !important;
+  color: #f1f5f9 !important;
+  font-size: 0.98rem !important;
+  line-height: 1.55 !important;
+}
+@keyframes gringoGradShift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+@keyframes gringoFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-4px); }
+}
+@keyframes gringoSweep {
+  0%, 65% { left: -60%; }
+  100% { left: 130%; }
+}
+@keyframes gringoPulseDot {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.45); opacity: 0.55; }
+}
+</style>
 <header class="welcome-banner">
-  <span class="welcome-tag">Live &amp; Active</span>
+  <span class="welcome-tag">LIVE &amp; ACTIVE</span>
   <h1>Welcome to MKY EL GRINGO</h1>
-  <p>Explore posts, quick links, and direct contact in a clean, fast experience.</p>
+  <p>Explore posts, quick links, and direct contact in a clean, vibrant experience.</p>
 </header>
 
 <style id="gringo-no-glow-motion">
