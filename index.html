@@ -1,53 +1,277 @@
+<style id="gringo-no-glow-motion">
+header *, nav *, [class*="brand"], [class*="logo"], #gringo-fixed-brand, #gringo-fixed-brand * {
+  text-shadow: none !important;
+  box-shadow: none !important;
+  filter: none !important;
+  animation: none !important;
+  transition: none !important;
+  transform: none !important;
+}
+</style>
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>mky el gringo — واجهة جديدة</title>
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-  <main class="page">
-    <header class="hero">
-      <span class="badge">إصدار جديد ومرتب</span>
-      <h1>mky el gringo</h1>
-      <p>مساحة مباشرة وأنيقة للمحتوى والتدوينات وروابط التواصل السريعة دون تعقيد أو ازدحام.</p>
-      <div class="actions">
-        <a class="btn btn-wa" href="https://wa.me/22227874189" target="_blank" rel="noopener noreferrer">تواصل عبر واتساب</a>
-        <a class="btn btn-yt" href="https://www.youtube.com/@EL7GRINGO" target="_blank" rel="noopener noreferrer">قناة يوتيوب</a>
-      </div>
-    </header>
+  <title>mky el gringo</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-    <section>
-      <div class="section-head">
-        <h2>التدوينات والملاحظات</h2>
-      </div>
-      <div class="posts">
-        <article class="post">
-          <div class="post-num">01</div>
-          <h3>بداية جديدة بواجهة أخف وأوضح</h3>
-          <p>تمت إعادة بناء الواجهة بهيكل نظيف وسريع الاستجابة على الهاتف مع إبقاء الوصول المباشر للتواصل.</p>
-          <button class="toggle-btn" type="button" onclick="this.nextElementSibling.classList.toggle('open')">قراءة التفاصيل</button>
-          <div class="post-body">
-            هذه النسخة مصممة لتكون خفيفة وسهلة التعديل والرفع من Termux إلى GitHub خطوة بخطوة.
-          </div>
-        </article>
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+      background-color: #0b0e14;
+      color: #f3f5f8;
+      line-height: 1.7;
+    }
 
-        <article class="post">
-          <div class="post-num">02</div>
-          <h3>محتوى متجدد وخطوات مباشرة</h3>
-          <p>يمكن إضافة تدوينات جديدة أو تعديل النصوص والألوان بسهولة في أي وقت حسب رغبتك.</p>
-          <button class="toggle-btn" type="button" onclick="this.nextElementSibling.classList.toggle('open')">قراءة التفاصيل</button>
-          <div class="post-body">
-            كل قسم مستقل ومرتب بحيث يظهر بشكل متناسق على شاشات الهواتف والمتصفحات.
-          </div>
-        </article>
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header {
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      background-color: rgba(11, 14, 20, 0.9);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 0;
+      gap: 16px;
+    }
+
+    .brand-sub {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: #f3f5f8;
+      background-color: rgba(230, 184, 92, 0.16);
+      border: 1px solid rgba(230, 184, 92, 0.35);
+      padding: 2px 7px;
+      border-radius: 999px;
+    }
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: #e6b85c;
+      letter-spacing: 0.5px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      font-size: 0.95rem;
+      color: #cbd2dc;
+    }
+
+    .nav-links a:hover {
+      color: #e6b85c;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 56px 0 36px;
+    }
+
+    .hero h1 {
+      font-size: 2rem;
+      margin-bottom: 14px;
+      color: #ffffff;
+    }
+
+    .hero p {
+      max-width: 600px;
+      margin: 0 auto 24px;
+      color: #b7c0ce;
+      font-size: 1.02rem;
+    }
+
+    .actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn-primary {
+      background-color: #e6b85c;
+      color: #11141a;
+      font-weight: 700;
+      padding: 12px 22px;
+      border-radius: 10px;
+    }
+
+    .btn-whatsapp {
+      background-color: #1db954;
+      color: #08130c;
+      font-weight: 700;
+      padding: 12px 22px;
+      border-radius: 10px;
+    }
+
+    .section {
+      padding: 28px 0;
+    }
+
+    .card {
+      background-color: #131822;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 16px;
+      padding: 22px;
+    }
+
+    .card h2 {
+      font-size: 1.3rem;
+      margin-bottom: 12px;
+      color: #e6b85c;
+    }
+
+    .card p {
+      color: #c5cdd9;
+      margin-bottom: 16px;
+    }
+
+    video {
+      width: 100%;
+      border-radius: 12px;
+      background-color: #000000;
+      display: block;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+    }
+
+    .box {
+      background-color: #131822;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 14px;
+      padding: 18px;
+    }
+
+    .box h3 {
+      font-size: 1.05rem;
+      margin-bottom: 8px;
+      color: #ffffff;
+    }
+
+    .box p {
+      font-size: 0.93rem;
+      color: #b7c0ce;
+    }
+
+    footer {
+      margin-top: 36px;
+      padding: 24px 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      text-align: center;
+      color: #9aa4b4;
+      font-size: 0.9rem;
+    }
+  
+@keyframes mkyPulseMove {
+  0% {
+    transform: translateX(0px) translateY(0px) scale(1);
+    text-shadow: 0 0 8px rgba(230, 184, 92, 0.35);
+  }
+  50% {
+    transform: translateX(-6px) translateY(-3px) scale(1.06);
+    text-shadow: 0 0 22px rgba(230, 184, 92, 0.85);
+  }
+  100% {
+    transform: translateX(0px) translateY(0px) scale(1);
+    text-shadow: 0 0 8px rgba(230, 184, 92, 0.35);
+  }
+}
+
+.logo,
+header .logo,
+footer .logo {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  animation: mkyPulseMove 2.2s ease-in-out infinite !important;
+  will-change: transform, text-shadow;
+}
+
+
+.social-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.btn-youtube {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: linear-gradient(135deg, #ff0033, #c40026);
+  color: #ffffff !important;
+  font-weight: 700;
+  text-decoration: none;
+  padding: 11px 20px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 6px 18px rgba(255, 0, 51, 0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.btn-youtube:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(255, 0, 51, 0.4);
+  filter: brightness(1.06);
+}
+
+</style>
+  
+        
       </div>
     </section>
 
-    <footer class="footer">
-      mky el gringo — جميع الحقوق محفوظة
-    </footer>
+    <section id="contact" class="section">
+      <div class="card">
+        <h2>تواصل معي</h2>
+        <p>يمكنك مراسلتي مباشرة عبر واتساب لأي استفسار أو تواصل سريع.</p>
+        <a href="https://wa.me/22227874189" target="_blank" rel="noopener noreferrer" class="btn-whatsapp store-btn">فتح محادثة واتساب</a>
+      </div>
+    </section>
   </main>
-</body>
-</html>
+
+  <footer>
+    <div class="container">
+      <p>© mky el gringo — جميع الحقوق محفوظة</p>
+    </div>
+  </footer>
+<section id="gringo-media-posts" class="gringo-sections">
+  <div class="gringo-sec-title">
+    <span><i class="fa-solid fa-film"></i> الفيديوهات</span>
+    <a href="https://www.youtube.com/@EL7GRINGO" target="_blank" rel="noopener">قناة يوتيوب &larr;</a>
+  </div>
+  <div class="gringo-grid">
+    <article class="gringo-card">
+      <span class="gringo-tag">عرض مباشر</span>
