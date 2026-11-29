@@ -1,63 +1,228 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>موقعي الاحترافي</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elgringo</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+      background-color: #0b0e14;
+      color: #f3f5f8;
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header {
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      background-color: rgba(11, 14, 20, 0.9);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 0;
+      gap: 16px;
+    }
+
+    .logo {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: #e6b85c;
+      letter-spacing: 0.5px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      font-size: 0.95rem;
+      color: #cbd2dc;
+    }
+
+    .nav-links a:hover {
+      color: #e6b85c;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 56px 0 36px;
+    }
+
+    .hero h1 {
+      font-size: 2rem;
+      margin-bottom: 14px;
+      color: #ffffff;
+    }
+
+    .hero p {
+      max-width: 600px;
+      margin: 0 auto 24px;
+      color: #b7c0ce;
+      font-size: 1.02rem;
+    }
+
+    .actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn-primary {
+      background-color: #e6b85c;
+      color: #11141a;
+      font-weight: 700;
+      padding: 12px 22px;
+      border-radius: 10px;
+    }
+
+    .btn-whatsapp {
+      background-color: #1db954;
+      color: #08130c;
+      font-weight: 700;
+      padding: 12px 22px;
+      border-radius: 10px;
+    }
+
+    .section {
+      padding: 28px 0;
+    }
+
+    .card {
+      background-color: #131822;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 16px;
+      padding: 22px;
+    }
+
+    .card h2 {
+      font-size: 1.3rem;
+      margin-bottom: 12px;
+      color: #e6b85c;
+    }
+
+    .card p {
+      color: #c5cdd9;
+      margin-bottom: 16px;
+    }
+
+    video {
+      width: 100%;
+      border-radius: 12px;
+      background-color: #000000;
+      display: block;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+    }
+
+    .box {
+      background-color: #131822;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 14px;
+      padding: 18px;
+    }
+
+    .box h3 {
+      font-size: 1.05rem;
+      margin-bottom: 8px;
+      color: #ffffff;
+    }
+
+    .box p {
+      font-size: 0.93rem;
+      color: #b7c0ce;
+    }
+
+    footer {
+      margin-top: 36px;
+      padding: 24px 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      text-align: center;
+      color: #9aa4b4;
+      font-size: 0.9rem;
+    }
+  </style>
 </head>
 <body>
-<video src="test.mp4" controls style="width:100%;max-width:600px;display:block;margin:20px auto;border-radius:12px;"></video>
-  <header class="navbar">
-    <div class="container nav-inner">
-      <a class="brand" href="#">موقعي<span>.</span></a>
+  <header>
+    <div class="container nav">
+      <a href="#top" class="logo">Elgringo</a>
       <nav class="nav-links">
-        <a href="#features">المسار</a>
+        <a href="#top">الرئيسية</a>
+        <a href="#video-section">المقطع</a>
         <a href="#contact">تواصل</a>
       </nav>
     </div>
   </header>
 
-  <main class="container">
+  <main id="top" class="container">
     <section class="hero">
-      <span class="badge">مبني عبر Termux</span>
-      <h1>واجهة ويب عصرية وسريعة من هاتفك</h1>
-      <p>أطوّر هذا المشروع خطوة بخطوة بتنظيم احترافي لملفات HTML و CSS، تمهيداً لرفعه ونشره عبر GitHub.</p>
+      <h1>أهلاً بك في مساحتي الخاصة</h1>
+      <p>مساحة شخصية بسيطة ومرتبة لمشاركة المقاطع والاهتمامات والتواصل المباشر بكل سهولة.</p>
       <div class="actions">
-        <a class="btn btn-primary" href="#features">استكشف المسار</a>
-        <a class="btn btn-secondary" href="#contact">ابدأ التواصل</a>
+        <a href="#video-section" class="btn-primary">شاهد المقطع</a>
+        <a href="https://wa.me/1234567890" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">تواصل عبر واتساب</a>
       </div>
     </section>
 
-    <section id="features" class="section">
-      <h2 class="section-title">ماذا يضم هذا الإصدار؟</h2>
+    <section id="video-section" class="section">
+      <div class="card">
+        <h2>المقطع المرئي</h2>
+        <p>مشهد قصير مختار للعرض المباشر داخل الصفحة.</p>
+        <video src="test.mp4" controls preload="metadata"></video>
+      </div>
+    </section>
+
+    <section class="section">
       <div class="grid">
-        <article class="card">
-          <h3>هيكلة نظيفة</h3>
-          <p>فصل البنية في HTML عن التنسيق في CSS لسهولة التطوير والتعديل مستقبلاً.</p>
-        </article>
-        <article class="card">
-          <h3>متجاوب مع الشاشات</h3>
-          <p>يتكيف تلقائياً مع شاشات الهواتف والأجهزة اللوحية والحواسيب بوضوح عالٍ.</p>
-        </article>
-        <article class="card">
-          <h3>جاهز لـ GitHub</h3>
-          <p>مجلد مشروع مرتب يسهل تتبعه بنظام Git ورفعه مباشرة إلى مستودعك.</p>
-        </article>
+        <div class="box">
+          <h3>اختيارات مميزة</h3>
+          <p>مقاطع وصور مختارة بعناية لتكون حاضرة بأسلوب واضح ومريح للعين.</p>
+        </div>
+        <div class="box">
+          <h3>تجربة سلسة</h3>
+          <p>تصميم متجاوب يعمل بوضوح على شاشات الهواتف والكمبيوتر دون تعقيد.</p>
+        </div>
       </div>
     </section>
 
     <section id="contact" class="section">
       <div class="card">
-        <h3>الخطوة القادمة</h3>
-        <p>بعد اعتماد التصميم والهوية البصرية، سنربط المشروع بمستودع GitHub ونفعّل الاستضافة المجانية.</p>
+        <h2>تواصل معي</h2>
+        <p>يمكنك مراسلتي مباشرة عبر واتساب لأي استفسار أو تواصل سريع.</p>
+        <a href="https://wa.me/1234567890" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">فتح محادثة واتساب</a>
       </div>
     </section>
   </main>
 
   <footer>
     <div class="container">
-      جميع الحقوق محفوظة &copy; 2026 — صُنع بشغف
+      <p>© Elgringo — جميع الحقوق محفوظة</p>
     </div>
   </footer>
 </body>
