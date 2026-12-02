@@ -1,0 +1,439 @@
+<style id="gringo-dark-bg">
+  html {
+    background-color: #090d16 !important;
+    min-height: 100% !important;
+    direction: ltr !important;
+  }
+  body {
+    background: radial-gradient(circle at top, #111c33 0%, #090d16 55%, #060911 100%) !important;
+    background-color: #090d16 !important;
+    color: #f8fafc !important;
+    min-height: 100vh !important;
+    margin: 0 !important;
+    padding: 0 12px 40px !important;
+    direction: ltr !important;
+    text-align: left !important;
+  }
+  #gringo-btns-row {
+    justify-content: flex-start !important;
+  }
+</style>
+<style id="gringo-hero-style">
+  .welcome-banner {
+    position: relative !important;
+    overflow: hidden !important;
+    max-width: 760px !important;
+    margin: 18px auto 22px !important;
+    padding: 26px 22px !important;
+    border-radius: 20px !important;
+    background: linear-gradient(125deg, #059669 0%, #2563eb 50%, #7c3aed 100%) !important;
+    background-size: 220% 220% !important;
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+    box-shadow: 0 14px 34px rgba(37, 99, 235, 0.35), 0 0 24px rgba(16, 185, 129, 0.25) !important;
+    text-align: left !important;
+    animation: gringoGradShift 6s ease infinite, gringoFloat 3.6s ease-in-out infinite !important;
+  }
+  .welcome-banner::before {
+    content: "" !important;
+    position: absolute !important;
+    top: -50% !important;
+    left: -60% !important;
+    width: 45% !important;
+    height: 200% !important;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent) !important;
+    transform: rotate(22deg) !important;
+    animation: gringoSweep 4s ease-in-out infinite !important;
+    pointer-events: none !important;
+  }
+  .welcome-tag {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    padding: 5px 12px !important;
+    border-radius: 999px !important;
+    background: rgba(9, 13, 22, 0.5) !important;
+    border: 1px solid rgba(255, 255, 255, 0.28) !important;
+    color: #fde047 !important;
+    font-size: 0.78rem !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.08em !important;
+    text-transform: uppercase !important;
+    margin-bottom: 12px !important;
+  }
+  .welcome-tag::before {
+    content: "" !important;
+    width: 9px !important;
+    height: 9px !important;
+    border-radius: 50% !important;
+    background: #4ade80 !important;
+    box-shadow: 0 0 12px #4ade80 !important;
+    animation: gringoPulseDot 1.4s ease-in-out infinite !important;
+  }
+  .welcome-banner h1 {
+    margin: 0 0 8px !important;
+    font-size: 1.8rem !important;
+    font-weight: 900 !important;
+    color: #ffffff !important;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35) !important;
+  }
+  .welcome-banner p {
+    margin: 0 !important;
+    color: #f8fafc !important;
+    font-size: 0.98rem !important;
+    line-height: 1.55 !important;
+  }
+
+  .social-store-row {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 12px !important;
+    align-items: center !important;
+    margin-top: 14px !important;
+  }
+  .store-social-btn {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 10px !important;
+    padding: 11px 18px !important;
+    border-radius: 12px !important;
+    font-weight: 700 !important;
+    font-size: 0.95rem !important;
+    text-decoration: none !important;
+    color: #ffffff !important;
+    width: auto !important;
+    height: auto !important;
+    max-width: none !important;
+  }
+  .store-social-btn svg,
+  .store-social-btn svg * {
+    width: 20px !important;
+    height: 20px !important;
+    max-width: 20px !important;
+    max-height: 20px !important;
+    fill: #ffffff !important;
+    flex-shrink: 0 !important;
+  }
+  .btn-wa-store {
+    background: linear-gradient(135deg, #25d366, #128c7e) !important;
+    box-shadow: 0 8px 20px rgba(37, 211, 102, 0.28) !important;
+  }
+  .btn-yt-store {
+    background: linear-gradient(135deg, #ff0033, #cc0000) !important;
+    box-shadow: 0 8px 20px rgba(255, 0, 51, 0.28) !important;
+  }
+
+  @keyframes gringoGradShift {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+  }
+  @keyframes gringoFloat {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-4px); }
+  }
+  @keyframes gringoSweep {
+    0%, 65% { left: -60%; }
+    100% { left: 130%; }
+  }
+  @keyframes gringoPulseDot {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.45); opacity: 0.55; }
+  }
+</style>
+<header class="welcome-banner">
+  <span class="welcome-tag">LIVE &amp; ACTIVE</span>
+  <h1>Welcome to MKY EL GRINGO</h1>
+  <p>Explore posts, quick links, and direct contact in a clean, vibrant experience.</p>
+</header>
+<style id="gringo-page-fix">
+  html, body {
+    background-color: #090d16 !important;
+    color: #f8fafc !important;
+    min-height: 100vh !important;
+    margin: 0 !important;
+    padding: 0 12px 32px !important;
+    direction: ltr !important;
+    text-align: left !important;
+  }
+  #gringo-btns-row {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+    gap: 12px !important;
+    align-items: center !important;
+    max-width: 760px !important;
+    margin: 0 auto 22px !important;
+  }
+  #gringo-btns-row a {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px !important;
+    padding: 10px 16px !important;
+    border-radius: 12px !important;
+    color: #ffffff !important;
+    font-weight: 700 !important;
+    font-size: 0.95rem !important;
+    text-decoration: none !important;
+    width: auto !important;
+    height: auto !important;
+    max-width: none !important;
+  }
+  #gringo-btns-row svg,
+  #gringo-btns-row svg * {
+    width: 18px !important;
+    height: 18px !important;
+    min-width: 18px !important;
+    max-width: 18px !important;
+    min-height: 18px !important;
+    max-height: 18px !important;
+    fill: #ffffff !important;
+    flex-shrink: 0 !important;
+    display: block !important;
+  }
+  #gringo-btns-row .gringo-wa {
+    background: linear-gradient(135deg, #25d366, #128c7e) !important;
+    box-shadow: 0 6px 18px rgba(37, 211, 102, 0.28) !important;
+  }
+  #gringo-btns-row .gringo-yt {
+    background: linear-gradient(135deg, #ff0033, #cc0000) !important;
+    box-shadow: 0 6px 18px rgba(255, 0, 51, 0.28) !important;
+  }
+</style>
+<div id="gringo-btns-row"><a class="gringo-wa" href="https://wa.me/22227874189" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.07 0C5.49 0 .16 5.33.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.74 1.46h.01c6.57 0 11.9-5.33 11.9-11.9 0-3.18-1.24-6.17-3.46-8.42zM12.08 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.89-9.89 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg><span>WhatsApp</span></a><a class="gringo-yt" href="https://www.youtube.com/@EL7GRINGO" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19 31.6 31.6 0 0 0 0 12a31.6 31.6 0 0 0 .5 5.81 3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14A31.6 31.6 0 0 0 24 12a31.6 31.6 0 0 0-.5-5.81zM9.6 15.6V8.4l6.27 3.6-6.27 3.6z"/></svg><span>YouTube</span></a>
+  <a id="gringo-kick-btn" href="https://kick.com/el-gringo5" target="_blank" rel="noopener noreferrer" aria-label="Kick"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3h6v5.2L14.6 3H21l-6.4 8.2L21.5 21H15l-5-6.5V21H4V3z"/></svg><span>Kick</span></a>
+</div>
+<style id="gringo-kick-style">
+#gringo-btns-row { display: flex !important; flex-wrap: wrap !important; justify-content: center !important; align-items: center !important; gap: 12px !important; }
+#gringo-kick-btn { display: inline-flex !important; align-items: center !important; justify-content: center !important; gap: 8px !important; padding: 10px 18px !important; border-radius: 12px !important; background: #53fc18 !important; color: #050708 !important; font-weight: 800 !important; font-size: 0.95rem !important; text-decoration: none !important; border: 1px solid rgba(83, 252, 24, 0.45) !important; box-shadow: 0 8px 20px rgba(83, 252, 24, 0.18) !important; }
+#gringo-kick-btn svg { width: 18px !important; height: 18px !important; flex-shrink: 0 !important; }
+</style>
+<style id="gringo-video-style">
+  #gringo-user-video {
+    max-width: 760px !important;
+    margin: 0 auto 24px !important;
+    padding: 20px !important;
+    border-radius: 18px !important;
+    background: rgba(255, 255, 255, 0.04) !important;
+    border: 1px solid rgba(255, 255, 255, 0.14) !important;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35) !important;
+    text-align: left !important;
+    direction: ltr !important;
+  }
+  .gringo-video-badge {
+    display: inline-block !important;
+    font-size: 0.75rem !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.08em !important;
+    text-transform: uppercase !important;
+    color: #34d399 !important;
+    background: rgba(16, 185, 129, 0.16) !important;
+    border: 1px solid rgba(52, 211, 153, 0.38) !important;
+    padding: 4px 10px !important;
+    border-radius: 999px !important;
+    margin-bottom: 10px !important;
+  }
+  #gringo-user-video h2 {
+    margin: 0 0 8px !important;
+    font-size: 1.25rem !important;
+    font-weight: 800 !important;
+    color: #ffffff !important;
+  }
+  #gringo-user-video p {
+    margin: 0 0 14px !important;
+    font-size: 0.94rem !important;
+    line-height: 1.55 !important;
+    color: #cbd5e1 !important;
+  }
+  .gringo-video-frame {
+    width: 100% !important;
+    border-radius: 14px !important;
+    overflow: hidden !important;
+    background: #020617 !important;
+    border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  }
+  .gringo-video-frame video {
+    display: block !important;
+    width: 100% !important;
+    max-height: 440px !important;
+    background: #000000 !important;
+  }
+</style>
+<section id="gringo-user-video">
+  <span class="gringo-video-badge">Featured Video</span>
+  <h2>Free Fire Best Highlights</h2>
+  <p>Watch the latest clip directly on the page.</p>
+  <div class="gringo-video-frame">
+    <video controls preload="metadata" playsinline>
+      <source src="video.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+  <div class="gringo-clip-actions" data-clip="freefire_highlights" data-title="Free Fire Best Highlights"><button type="button" class="gringo-action-btn gringo-like-btn"><span>&#10084;</span><span>Like</span><span class="gringo-like-count">1</span></button><button type="button" class="gringo-action-btn gringo-share-btn"><span>&#8618;</span><span>Share</span></button><span class="gringo-action-status"></span></div>
+</section>
+<style id="gringo-extra-style">
+  #gringo-extra-hub {
+    max-width: 760px !important;
+    margin: 0 auto 24px !important;
+    padding: 20px !important;
+    border-radius: 18px !important;
+    background: rgba(255, 255, 255, 0.04) !important;
+    border: 1px solid rgba(255, 255, 255, 0.14) !important;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35) !important;
+    text-align: left !important;
+    direction: ltr !important;
+  }
+  .gringo-hub-badge {
+    display: inline-block !important;
+    font-size: 0.75rem !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.08em !important;
+    text-transform: uppercase !important;
+    color: #93c5fd !important;
+    background: rgba(59, 130, 246, 0.16) !important;
+    border: 1px solid rgba(147, 197, 253, 0.35) !important;
+    padding: 4px 10px !important;
+    border-radius: 999px !important;
+    margin-bottom: 10px !important;
+  }
+  #gringo-extra-hub h2 {
+    margin: 0 0 8px !important;
+    font-size: 1.2rem !important;
+    font-weight: 800 !important;
+    color: #ffffff !important;
+  }
+  #gringo-extra-hub p {
+    margin: 0 0 14px !important;
+    font-size: 0.94rem !important;
+    line-height: 1.55 !important;
+    color: #cbd5e1 !important;
+  }
+  .gringo-quick-grid {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)) !important;
+    gap: 12px !important;
+  }
+  .gringo-quick-card {
+    padding: 14px !important;
+    border-radius: 14px !important;
+    background: rgba(15, 23, 42, 0.75) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  }
+  .gringo-quick-card strong {
+    display: block !important;
+    font-size: 0.95rem !important;
+    color: #ffffff !important;
+    margin-bottom: 4px !important;
+  }
+  .gringo-quick-card span {
+    display: block !important;
+    font-size: 0.85rem !important;
+    color: #94a3b8 !important;
+    line-height: 1.45 !important;
+  }
+  #gringo-footer {
+    max-width: 760px !important;
+    margin: 8px auto 0 !important;
+    padding: 14px 6px !important;
+    text-align: center !important;
+    font-size: 0.82rem !important;
+    color: #64748b !important;
+    direction: ltr !important;
+  }
+</style>
+<section id="gringo-extra-hub">
+  <span class="gringo-hub-badge">Creator Hub</span>
+  <h2>About MKY EL GRINGO</h2>
+  <p>Gaming highlights, fast updates, and direct channels in one clean, dark-mode space.</p>
+  <div class="gringo-quick-grid">
+    <div class="gringo-quick-card">
+      <strong>Free Fire Clips</strong>
+      <span>Action highlights and gameplay moments updated directly on the page.</span>
+    </div>
+    <div class="gringo-quick-card">
+      <strong>Community &amp; Contact</strong>
+      <span>Reach out directly on WhatsApp or catch full uploads on YouTube.</span>
+    </div>
+  </div>
+</section>
+<style id="gringo-comments-style">
+#gringo-comments-box { max-width: 760px !important; margin: 0 auto 24px !important; padding: 20px !important; border-radius: 18px !important; background: rgba(255, 255, 255, 0.04) !important; border: 1px solid rgba(255, 255, 255, 0.14) !important; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35) !important; text-align: left !important; direction: ltr !important; }
+#gringo-comments-box h2 { margin: 0 0 8px !important; font-size: 1.2rem !important; font-weight: 800 !important; color: #ffffff !important; }
+#gringo-comments-box p { margin: 0 0 12px !important; font-size: 0.92rem !important; color: #cbd5e1 !important; }
+.gringo-giscus-note { padding: 12px 14px !important; border-radius: 12px !important; background: rgba(15, 23, 42, 0.8) !important; border: 1px dashed rgba(148, 163, 184, 0.35) !important; color: #94a3b8 !important; font-size: 0.86rem !important; }
+</style>
+<section id="gringo-comments-box">
+  <h2>Comments</h2>
+  <p>Share your thoughts on the clips below.</p>
+<script src="https://giscus.app/client.js"
+        data-repo="elgringo444/My-website"
+        data-repo-id="R_kgDONfDoFg"
+        data-category="Announcements"
+        data-category-id="DIC_kwDONfDoFs4DMPTJ"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="bottom"
+        data-theme="dark"
+        data-lang="en"
+        crossorigin="anonymous"
+        async>
+</script>
+  
+</section>
+<footer id="gringo-footer">&copy; 2026 MKY EL GRINGO. All rights reserved.</footer>
+
+<style id="gringo-actions-style">
+.gringo-clip-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 12px; direction: ltr; }
+.gringo-action-btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 10px; background: rgba(255, 255, 255, 0.07); color: #f8fafc; border: 1px solid rgba(255, 255, 255, 0.16); font-size: 0.88rem; font-weight: 700; cursor: pointer; }
+.gringo-action-btn.liked { background: rgba(239, 68, 68, 0.2); border-color: rgba(248, 113, 113, 0.55); color: #fca5a5; }
+.gringo-action-status { font-size: 0.82rem; color: #94a3b8; margin-left: 4px; }
+</style>
+<script id="gringo-actions-script">
+(function() {
+  const pageUrl = window.location.href;
+  document.querySelectorAll(".gringo-clip-actions").forEach((box, idx) => {
+    const key = "gringo_like_" + (box.dataset.clip || ("clip_" + idx));
+    const btn = box.querySelector(".gringo-like-btn");
+    const countEl = box.querySelector(".gringo-like-count");
+    const shareBtn = box.querySelector(".gringo-share-btn");
+    const statusEl = box.querySelector(".gringo-action-status");
+    let baseCount = parseInt(countEl.textContent, 10) || 0;
+    let liked = localStorage.getItem(key) === "1";
+
+    function render() {
+      btn.classList.toggle("liked", liked);
+      countEl.textContent = liked ? baseCount + 1 : baseCount;
+    }
+    render();
+
+    btn.addEventListener("click", () => {
+      liked = !liked;
+      localStorage.setItem(key, liked ? "1" : "0");
+      render();
+      if (statusEl) statusEl.textContent = liked ? "Liked!" : "";
+    });
+
+    shareBtn.addEventListener("click", async () => {
+      const title = box.dataset.title || "MKY EL GRINGO Clip";
+      if (navigator.share) {
+        try {
+          await navigator.share({ title: title, url: pageUrl });
+          if (statusEl) statusEl.textContent = "Shared!";
+          return;
+        } catch (e) {}
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        try {
+          await navigator.clipboard.writeText(pageUrl);
+          if (statusEl) statusEl.textContent = "Link copied!";
+          return;
+        } catch (e) {}
+      }
+      if (statusEl) statusEl.textContent = pageUrl;
+    });
+  });
+})();
+</script>
